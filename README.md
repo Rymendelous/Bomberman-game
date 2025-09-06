@@ -10,7 +10,7 @@ Le projet peut être build et run sur Linux, Mac et Windows 32-bit, à condition
 Les commandes listées plus bas marchent seulement sous Mac et Linux, Windows utilise des commandes différentes.  
   
 <ins>Outils utilisés :</ins>  
-Le code a été ralisé en C++.  
+Le code a été réalisé en C++.  
 SDL2 pour l'interface graphique (avec les extensions image, ttf, et mixer.)  
 CMake pour build le projet.  
 Doxygen pour la documentation.  
